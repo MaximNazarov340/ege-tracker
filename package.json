@@ -39,6 +39,7 @@
     "directories": {
       "output": "release"
     },
+    "publish": null
     "files": [
       "dist/**/*",
       "dist-electron/**/*",
@@ -61,3 +62,4 @@
     "esbuild@0.25.12": true
   }
 }
+
