@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-electron/
+release/
+.env
+*.log
+__pycache__/
+.venv-pyside/
